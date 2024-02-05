@@ -24,3 +24,12 @@ Template is included in the gallery.html file at the bottom. Add this to the top
 
 ## New Galleries
 The system now is a little inefficient, but it works. Add new galleries to the beginning of the lists in the JS, and keep everything in order as you add more information. I'm going to experiment with using a JSON file at some point, so maybe this will be a little different when that happens.
+Process for adding a new gallery:
+1. Select a shortened name and title for the new gallery, and determine the school year and amount of photos.
+2. Append info from step 1. into the lists at the top of the JS script in the HTML document.
+3. Add all photos to the static/images/gallery folder using the naming convention name#.jpg, where name is the shortened name and # is the number image, starting from 0 (this is NOT MatLab).
+4. Test and revise if necessary
+
+Tips:
+- START PHOTO INDEXING FROM 0 (this is NOT MATLAB!)
+- Append to the beginning of lists
